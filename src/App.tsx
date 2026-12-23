@@ -10,9 +10,9 @@ function App() {
     
     <Routes>
       <Route path="/" element={<Home />} />
-      <Route path="/cardpage" element={<CardPage />} />
-      <Route path="/cardpage" element={<CardPage />} />
-      <Route path="/cardpage" element={<CardPage />} />
+      <Route path="/cardpage/:busID" element={<CardPage />} />
+      <Route path="/cardpage/:busID" element={<CardPage />} />
+      <Route path="/cardpage/:busID" element={<CardPage />} />
 
       <Route path="*" element={<h1>找不到此頁面</h1>} />
     </Routes>

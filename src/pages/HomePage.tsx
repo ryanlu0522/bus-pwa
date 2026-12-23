@@ -11,25 +11,25 @@ function HomePage() {
         <button>
           查詢附近站牌
         </button>
-        <p>revision: 5</p>
-        <p>add react-router</p>
+        <p>revision: 6</p>
+        <p>pass busID from HomePage to CardPage</p>
       </div>
 
       <div className="card-container">
         <div className="card"
-          onClick={() => navigate('/cardpage')}>
+          onClick={() => navigate('/cardpage/706')}>
           <h2>公車1</h2>
           <p>706</p>
         </div>
 
         <div className="card"
-          onClick={() => navigate('/cardpage')}>
+          onClick={() => navigate('/cardpage/311')}>
           <h2>公車2</h2>
           <p>311</p>
         </div>
 
         <div className="card"
-          onClick={() => navigate('/cardpage')}>
+          onClick={() => navigate('/cardpage/綠2右')}>
           <h2>公車3</h2>
           <p>綠2右</p>
         </div>

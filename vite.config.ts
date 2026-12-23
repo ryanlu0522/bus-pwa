@@ -10,13 +10,16 @@ export default defineConfig({
       registerType: 'autoUpdate',
 
       manifest: {
-        name: 'Bus Information',
-        short_name: 'Bus',
+        name: 'BusInfo',
+        short_name: 'BusInfo',
         description: '公車即時資訊查詢',
         theme_color: '#ffffff',
         background_color: '#ffffff',
         display: 'standalone',
-        start_url: '/',
+        
+        start_url: '/bus-pwa/',
+        scope: '/bus-pwa/',
+
         icons: [
           {
             src: 'pwa-192x192.png',

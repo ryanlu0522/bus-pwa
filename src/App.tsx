@@ -6,8 +6,8 @@ function App() {
       <button>
         查詢附近站牌
       </button>
-      <p>revision: 2</p>
-      <p>color-theme</p>
+      <p>revision: 3</p>
+      <p>disable dark mode</p>
     </div>
   )
 }

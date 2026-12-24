@@ -1,0 +1,2650 @@
+[
+    {
+        "RouteUID": "NWT10196",
+        "RouteID": "10196",
+        "RouteName": {
+            "Zh_tw": "706",
+            "En": "706"
+        },
+        "Operators": [
+            {
+                "OperatorID": "16176",
+                "OperatorName": {
+                    "Zh_tw": "臺北客運",
+                    "En": "Taipei Bus Co., Ltd."
+                },
+                "OperatorCode": "TaipeiBus",
+                "OperatorNo": "1407"
+            }
+        ],
+        "SubRouteUID": "NWT158514",
+        "SubRouteID": "158514",
+        "SubRouteName": {
+            "Zh_tw": "706",
+            "En": "706"
+        },
+        "Direction": 0,
+        "City": "NewTaipei",
+        "CityCode": "NWT",
+        "Stops": [
+            {
+                "StopUID": "NWT214704",
+                "StopID": "214704",
+                "StopName": {
+                    "Zh_tw": "三峽二站",
+                    "En": "Sanxia Stop 2"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 1,
+                "StopPosition": {
+                    "PositionLon": 121.378934,
+                    "PositionLat": 24.941182,
+                    "GeoHash": "wsqmfh3ky"
+                },
+                "StationID": "72702",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35069",
+                "StopID": "35069",
+                "StopName": {
+                    "Zh_tw": "姑娘廟",
+                    "En": "Guniang Temple"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 2,
+                "StopPosition": {
+                    "PositionLon": 121.379266,
+                    "PositionLat": 24.94237,
+                    "GeoHash": "wsqmfh9ev"
+                },
+                "StationID": "3289",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35070",
+                "StopID": "35070",
+                "StopName": {
+                    "Zh_tw": "大義路口",
+                    "En": "Dayi Rd. Entrance"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 3,
+                "StopPosition": {
+                    "PositionLon": 121.378919,
+                    "PositionLat": 24.944346,
+                    "GeoHash": "wsqmfhcrm"
+                },
+                "StationID": "18019",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35071",
+                "StopID": "35071",
+                "StopName": {
+                    "Zh_tw": "大學風呂(大義路)",
+                    "En": "Daxue Fenglu Community(Dayi Rd.)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 4,
+                "StopPosition": {
+                    "PositionLon": 121.3775706,
+                    "PositionLat": 24.94675265,
+                    "GeoHash": "wsqmfj2mq"
+                },
+                "StationID": "18001",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT138203",
+                "StopID": "138203",
+                "StopName": {
+                    "Zh_tw": "海洋公園",
+                    "En": "Ocean Park"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 5,
+                "StopPosition": {
+                    "PositionLon": 121.3765923,
+                    "PositionLat": 24.947112,
+                    "GeoHash": "wsqmcvrxr"
+                },
+                "StationID": "72787",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35072",
+                "StopID": "35072",
+                "StopName": {
+                    "Zh_tw": "學勤路",
+                    "En": "Xuechin Rd."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 6,
+                "StopPosition": {
+                    "PositionLon": 121.37483,
+                    "PositionLat": 24.94629,
+                    "GeoHash": "wsqmcvq6w"
+                },
+                "StationID": "3307",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35073",
+                "StopID": "35073",
+                "StopName": {
+                    "Zh_tw": "臺北大學正門",
+                    "En": "Nat'l Taipei U. (Main Gate)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 7,
+                "StopPosition": {
+                    "PositionLon": 121.37368,
+                    "PositionLat": 24.94489,
+                    "GeoHash": "wsqmcvjde"
+                },
+                "StationID": "3282",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT57545",
+                "StopID": "57545",
+                "StopName": {
+                    "Zh_tw": "大學學成路口",
+                    "En": "Daxue and Xuecheng Rd. Intersection"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 8,
+                "StopPosition": {
+                    "PositionLon": 121.3749655,
+                    "PositionLat": 24.943183,
+                    "GeoHash": "wsqmcuy89"
+                },
+                "StationID": "72732",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT224644",
+                "StopID": "224644",
+                "StopName": {
+                    "Zh_tw": "龍埔國小",
+                    "En": "Long Pu Elementary School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 9,
+                "StopPosition": {
+                    "PositionLon": 121.377036,
+                    "PositionLat": 24.940363,
+                    "GeoHash": "wsqmfh201"
+                },
+                "StationID": "72730",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT224645",
+                "StopID": "224645",
+                "StopName": {
+                    "Zh_tw": "龍埔",
+                    "En": "Longpu"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 10,
+                "StopPosition": {
+                    "PositionLon": 121.3780709,
+                    "PositionLat": 24.939573,
+                    "GeoHash": "wsqmfh0gd"
+                },
+                "StationID": "72824",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT224646",
+                "StopID": "224646",
+                "StopName": {
+                    "Zh_tw": "捷運三峽站",
+                    "En": "MRT Sanxia Sta."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 11,
+                "StopPosition": {
+                    "PositionLon": 121.376589,
+                    "PositionLat": 24.939043,
+                    "GeoHash": "wsqmcup8r"
+                },
+                "StationID": "1165610586",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35075",
+                "StopID": "35075",
+                "StopName": {
+                    "Zh_tw": "龍恩公園",
+                    "En": "Longne Park"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 12,
+                "StopPosition": {
+                    "PositionLon": 121.3709899,
+                    "PositionLat": 24.94137,
+                    "GeoHash": "wsqmcu7wj"
+                },
+                "StationID": "72793",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT196186",
+                "StopID": "196186",
+                "StopName": {
+                    "Zh_tw": "三峽國中一",
+                    "En": "Sanxia Junior High School I"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 13,
+                "StopPosition": {
+                    "PositionLon": 121.369186,
+                    "PositionLat": 24.938689,
+                    "GeoHash": "wsqmcgfq7"
+                },
+                "StationID": "1165609395",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35078",
+                "StopID": "35078",
+                "StopName": {
+                    "Zh_tw": "三峽國中",
+                    "En": "Sanxia Junior High School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 14,
+                "StopPosition": {
+                    "PositionLon": 121.370724,
+                    "PositionLat": 24.938309,
+                    "GeoHash": "wsqmcggkn"
+                },
+                "StationID": "3268",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35079",
+                "StopID": "35079",
+                "StopName": {
+                    "Zh_tw": "復興路",
+                    "En": "Fuxing Rd."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 15,
+                "StopPosition": {
+                    "PositionLon": 121.3726289,
+                    "PositionLat": 24.937495,
+                    "GeoHash": "wsqmcgsz7"
+                },
+                "StationID": "72800",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35080",
+                "StopID": "35080",
+                "StopName": {
+                    "Zh_tw": "三峽老街(復興路)",
+                    "En": "Sanxia Old Street (Fuxing Rd.)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 16,
+                "StopPosition": {
+                    "PositionLon": 121.3741879,
+                    "PositionLat": 24.93608309,
+                    "GeoHash": "wsqmcgmzp"
+                },
+                "StationID": "18058",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35081",
+                "StopID": "35081",
+                "StopName": {
+                    "Zh_tw": "礁溪里",
+                    "En": "JiaoXi Village"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 17,
+                "StopPosition": {
+                    "PositionLon": 121.37551,
+                    "PositionLat": 24.932689,
+                    "GeoHash": "wsqmcfygq"
+                },
+                "StationID": "3310",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35082",
+                "StopID": "35082",
+                "StopName": {
+                    "Zh_tw": "介壽國小",
+                    "En": "Jieshou Elementary School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 18,
+                "StopPosition": {
+                    "PositionLon": 121.379262,
+                    "PositionLat": 24.93019,
+                    "GeoHash": "wsqmf43sv"
+                },
+                "StationID": "18037",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35083",
+                "StopID": "35083",
+                "StopName": {
+                    "Zh_tw": "怡華",
+                    "En": "Yihua"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 19,
+                "StopPosition": {
+                    "PositionLon": 121.381069,
+                    "PositionLat": 24.930158,
+                    "GeoHash": "wsqmf46ux"
+                },
+                "StationID": "3290",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35084",
+                "StopID": "35084",
+                "StopName": {
+                    "Zh_tw": "介壽路一段412巷",
+                    "En": "Jusheng Company"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 20,
+                "StopPosition": {
+                    "PositionLon": 121.385095,
+                    "PositionLat": 24.931522,
+                    "GeoHash": "wsqmf4tut"
+                },
+                "StationID": "18039",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35085",
+                "StopID": "35085",
+                "StopName": {
+                    "Zh_tw": "員潭仔溝",
+                    "En": "Yuantanzigou"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 21,
+                "StopPosition": {
+                    "PositionLon": 121.3866366,
+                    "PositionLat": 24.93307081,
+                    "GeoHash": "wsqmf4zj9"
+                },
+                "StationID": "3295",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35086",
+                "StopID": "35086",
+                "StopName": {
+                    "Zh_tw": "溪南里",
+                    "En": "Xinan Village"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 22,
+                "StopPosition": {
+                    "PositionLon": 121.39106,
+                    "PositionLat": 24.93521,
+                    "GeoHash": "wsqmf7660"
+                },
+                "StationID": "18040",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35087",
+                "StopID": "35087",
+                "StopName": {
+                    "Zh_tw": "林厝",
+                    "En": "Lincuo"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 23,
+                "StopPosition": {
+                    "PositionLon": 121.393817,
+                    "PositionLat": 24.935708,
+                    "GeoHash": "wsqmf7km0"
+                },
+                "StationID": "18041",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35088",
+                "StopID": "35088",
+                "StopName": {
+                    "Zh_tw": "橫溪",
+                    "En": "Hengxi"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 24,
+                "StopPosition": {
+                    "PositionLon": 121.395837,
+                    "PositionLat": 24.937183,
+                    "GeoHash": "wsqmf7tv8"
+                },
+                "StationID": "18042",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35089",
+                "StopID": "35089",
+                "StopName": {
+                    "Zh_tw": "介壽路三段",
+                    "En": "Jieshou Rd. Sec. 3"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 25,
+                "StopPosition": {
+                    "PositionLon": 121.395703,
+                    "PositionLat": 24.939072,
+                    "GeoHash": "wsqmfkj8s"
+                },
+                "StationID": "18043",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35090",
+                "StopID": "35090",
+                "StopName": {
+                    "Zh_tw": "加油站",
+                    "En": "Gas Sta."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 26,
+                "StopPosition": {
+                    "PositionLon": 121.398554,
+                    "PositionLat": 24.941784,
+                    "GeoHash": "wsqmfkx8r"
+                },
+                "StationID": "18044",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35091",
+                "StopID": "35091",
+                "StopName": {
+                    "Zh_tw": "溪北里",
+                    "En": "Xibei Village"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 27,
+                "StopPosition": {
+                    "PositionLon": 121.401605,
+                    "PositionLat": 24.943434,
+                    "GeoHash": "wsqmfscfn"
+                },
+                "StationID": "18045",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35092",
+                "StopID": "35092",
+                "StopName": {
+                    "Zh_tw": "捷運長壽山站",
+                    "En": "MRT Changshoushan Sta."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 28,
+                "StopPosition": {
+                    "PositionLon": 121.403346,
+                    "PositionLat": 24.944505,
+                    "GeoHash": "wsqmft50q"
+                },
+                "StationID": "18046",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35093",
+                "StopID": "35093",
+                "StopName": {
+                    "Zh_tw": "長壽山",
+                    "En": "Changshoushan"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 29,
+                "StopPosition": {
+                    "PositionLon": 121.404395,
+                    "PositionLat": 24.945465,
+                    "GeoHash": "wsqmft5vz"
+                },
+                "StationID": "18047",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35094",
+                "StopID": "35094",
+                "StopName": {
+                    "Zh_tw": "德門廟",
+                    "En": "Demen Temple"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 30,
+                "StopPosition": {
+                    "PositionLon": 121.40683,
+                    "PositionLat": 24.94828,
+                    "GeoHash": "wsqmftty2"
+                },
+                "StationID": "18024",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35095",
+                "StopID": "35095",
+                "StopName": {
+                    "Zh_tw": "媽祖田",
+                    "En": "Mazutian"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 31,
+                "StopPosition": {
+                    "PositionLon": 121.411206,
+                    "PositionLat": 24.951976,
+                    "GeoHash": "wsqmfy2gy"
+                },
+                "StationID": "10066",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35096",
+                "StopID": "35096",
+                "StopName": {
+                    "Zh_tw": "捷運媽祖田站(太陽城社區)",
+                    "En": "MRT Mazutian Sta.(Taiyangcheng Community)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 32,
+                "StopPosition": {
+                    "PositionLon": 121.412149,
+                    "PositionLat": 24.953331,
+                    "GeoHash": "wsqmfy9es"
+                },
+                "StationID": "10067",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35097",
+                "StopID": "35097",
+                "StopName": {
+                    "Zh_tw": "頂埔國小",
+                    "En": "Dingpu Elementary School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 33,
+                "StopPosition": {
+                    "PositionLon": 121.414282,
+                    "PositionLat": 24.956227,
+                    "GeoHash": "wsqmfz5ht"
+                },
+                "StationID": "10068",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT222413",
+                "StopID": "222413",
+                "StopName": {
+                    "Zh_tw": "頂埔",
+                    "En": "Dingpu"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 34,
+                "StopPosition": {
+                    "PositionLon": 121.417136,
+                    "PositionLat": 24.958169,
+                    "GeoHash": "wsqmfzmrb"
+                },
+                "StationID": "10069",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT184277",
+                "StopID": "184277",
+                "StopName": {
+                    "Zh_tw": "捷運頂埔站",
+                    "En": "MRT Dingpu Sta."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 35,
+                "StopPosition": {
+                    "PositionLon": 121.418269,
+                    "PositionLat": 24.958842,
+                    "GeoHash": "wsqmfzw5f"
+                },
+                "StationID": "72672",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35100",
+                "StopID": "35100",
+                "StopName": {
+                    "Zh_tw": "大暖路口",
+                    "En": "Danuan Rd. Entrance"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 36,
+                "StopPosition": {
+                    "PositionLon": 121.42204,
+                    "PositionLat": 24.96147,
+                    "GeoHash": "wsqq500g4"
+                },
+                "StationID": "3184",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35101",
+                "StopID": "35101",
+                "StopName": {
+                    "Zh_tw": "土城工業區",
+                    "En": "Tucheng Industrial Dist."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 37,
+                "StopPosition": {
+                    "PositionLon": 121.425079,
+                    "PositionLat": 24.962537,
+                    "GeoHash": "wsqq50713"
+                },
+                "StationID": "10070",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35102",
+                "StopID": "35102",
+                "StopName": {
+                    "Zh_tw": "福德宮",
+                    "En": "Fude Temple"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 38,
+                "StopPosition": {
+                    "PositionLon": 121.427371,
+                    "PositionLat": 24.963818,
+                    "GeoHash": "wsqq50s8y"
+                },
+                "StationID": "10071",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35103",
+                "StopID": "35103",
+                "StopName": {
+                    "Zh_tw": "土城國中",
+                    "En": "Tucheng Junior High School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 39,
+                "StopPosition": {
+                    "PositionLon": 121.430929,
+                    "PositionLat": 24.964872,
+                    "GeoHash": "wsqq50xqc"
+                },
+                "StationID": "10072",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35104",
+                "StopID": "35104",
+                "StopName": {
+                    "Zh_tw": "中央路三段",
+                    "En": "Zhongyang Rd. Sec. 3"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 40,
+                "StopPosition": {
+                    "PositionLon": 121.434258,
+                    "PositionLat": 24.965538,
+                    "GeoHash": "wsqq52cdz"
+                },
+                "StationID": "10073",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35105",
+                "StopID": "35105",
+                "StopName": {
+                    "Zh_tw": "捷運永寧站",
+                    "En": "MRT Yongning Station"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 41,
+                "StopPosition": {
+                    "PositionLon": 121.4365891,
+                    "PositionLat": 24.96693499,
+                    "GeoHash": "wsqq5356v"
+                },
+                "StationID": "3224",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35106",
+                "StopID": "35106",
+                "StopName": {
+                    "Zh_tw": "忠義路口",
+                    "En": "Zhongyi Rd. Entrance"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 42,
+                "StopPosition": {
+                    "PositionLon": 121.439524,
+                    "PositionLat": 24.968824,
+                    "GeoHash": "wsqq53mtf"
+                },
+                "StationID": "10094",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35107",
+                "StopID": "35107",
+                "StopName": {
+                    "Zh_tw": "土城區公所",
+                    "En": "Tucheng Dist. Office"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 43,
+                "StopPosition": {
+                    "PositionLon": 121.443347,
+                    "PositionLat": 24.971621,
+                    "GeoHash": "wsqq59bq5"
+                },
+                "StationID": "3177",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35108",
+                "StopID": "35108",
+                "StopName": {
+                    "Zh_tw": "捷運土城站",
+                    "En": "MRT Tucheng Station"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 44,
+                "StopPosition": {
+                    "PositionLon": 121.445122,
+                    "PositionLat": 24.973711,
+                    "GeoHash": "wsqq5d3dk"
+                },
+                "StationID": "3223",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35109",
+                "StopID": "35109",
+                "StopName": {
+                    "Zh_tw": "土城醫院",
+                    "En": "Tucheng Hospital"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 45,
+                "StopPosition": {
+                    "PositionLon": 121.448771,
+                    "PositionLat": 24.976884,
+                    "GeoHash": "wsqq5dukc"
+                },
+                "StationID": "3212",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35110",
+                "StopID": "35110",
+                "StopName": {
+                    "Zh_tw": "柑林橋",
+                    "En": "Ganlin Bridge"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 46,
+                "StopPosition": {
+                    "PositionLon": 121.450576,
+                    "PositionLat": 24.978201,
+                    "GeoHash": "wsqq5ejse"
+                },
+                "StationID": "3214",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35111",
+                "StopID": "35111",
+                "StopName": {
+                    "Zh_tw": "新北高工(金城)",
+                    "En": "New Taipei Vocational High School(Jincheng)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 47,
+                "StopPosition": {
+                    "PositionLon": 121.45237,
+                    "PositionLat": 24.97978,
+                    "GeoHash": "wsqq5eqvv"
+                },
+                "StationID": "3219",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35112",
+                "StopID": "35112",
+                "StopName": {
+                    "Zh_tw": "裕民路口(金城路)",
+                    "En": "Yumin Rd. Entrance"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 48,
+                "StopPosition": {
+                    "PositionLon": 121.454642,
+                    "PositionLat": 24.981473,
+                    "GeoHash": "wsqq5g8xd"
+                },
+                "StationID": "10096",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35113",
+                "StopID": "35113",
+                "StopName": {
+                    "Zh_tw": "中正國中",
+                    "En": "Zhongzheng Junior High School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 49,
+                "StopPosition": {
+                    "PositionLon": 121.456615,
+                    "PositionLat": 24.982947,
+                    "GeoHash": "wsqq5u400"
+                },
+                "StationID": "3187",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35114",
+                "StopID": "35114",
+                "StopName": {
+                    "Zh_tw": "臺灣新北地方法院(金城)",
+                    "En": "Banqiao District Court"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 50,
+                "StopPosition": {
+                    "PositionLon": 121.459549,
+                    "PositionLat": 24.98446,
+                    "GeoHash": "wsqq5uk1h"
+                },
+                "StationID": "3206",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35115",
+                "StopID": "35115",
+                "StopName": {
+                    "Zh_tw": "清水國小",
+                    "En": "Qingshui Elementary School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 51,
+                "StopPosition": {
+                    "PositionLon": 121.462871,
+                    "PositionLat": 24.985364,
+                    "GeoHash": "wsqq5uqw6"
+                },
+                "StationID": "10106",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35116",
+                "StopID": "35116",
+                "StopName": {
+                    "Zh_tw": "永豐路口",
+                    "En": "Yongfeng Rd. Entrance"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 52,
+                "StopPosition": {
+                    "PositionLon": 121.465217,
+                    "PositionLat": 24.986269,
+                    "GeoHash": "wsqqhh878"
+                },
+                "StationID": "3198",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35117",
+                "StopID": "35117",
+                "StopName": {
+                    "Zh_tw": "平和里",
+                    "En": "Pinghe Village"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 53,
+                "StopPosition": {
+                    "PositionLon": 121.468935,
+                    "PositionLat": 24.988257,
+                    "GeoHash": "wsqqhhfzp"
+                },
+                "StationID": "3197",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35118",
+                "StopID": "35118",
+                "StopName": {
+                    "Zh_tw": "變電所",
+                    "En": "Transformer Station"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 54,
+                "StopPosition": {
+                    "PositionLon": 121.47114,
+                    "PositionLat": 24.989461,
+                    "GeoHash": "wsqqhjhw4"
+                },
+                "StationID": "10107",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35119",
+                "StopID": "35119",
+                "StopName": {
+                    "Zh_tw": "駕訓中心",
+                    "En": "Drivers Training Center"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 55,
+                "StopPosition": {
+                    "PositionLon": 121.477332,
+                    "PositionLat": 24.992043,
+                    "GeoHash": "wsqqhm9j4"
+                },
+                "StationID": "3250",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35120",
+                "StopID": "35120",
+                "StopName": {
+                    "Zh_tw": "中和高中",
+                    "En": "Zhonghe Senior High School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 56,
+                "StopPosition": {
+                    "PositionLon": 121.4789782,
+                    "PositionLat": 24.99430779,
+                    "GeoHash": "wsqqhq463"
+                },
+                "StationID": "3071",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35121",
+                "StopID": "35121",
+                "StopName": {
+                    "Zh_tw": "連城路",
+                    "En": "Liancheng Rd."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 57,
+                "StopPosition": {
+                    "PositionLon": 121.482957,
+                    "PositionLat": 24.995553,
+                    "GeoHash": "wsqqhqm1w"
+                },
+                "StationID": "3135",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35122",
+                "StopID": "35122",
+                "StopName": {
+                    "Zh_tw": "連城中正路口",
+                    "En": "Liancheng Zhongzheng Intersection"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 58,
+                "StopPosition": {
+                    "PositionLon": 121.484429,
+                    "PositionLat": 24.996128,
+                    "GeoHash": "wsqqhqqkb"
+                },
+                "StationID": "3124",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35124",
+                "StopID": "35124",
+                "StopName": {
+                    "Zh_tw": "台貿一村",
+                    "En": "Taimao 1st. Village"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 59,
+                "StopPosition": {
+                    "PositionLon": 121.492320399314,
+                    "PositionLat": 24.9965568353221,
+                    "GeoHash": "wsqqhwkp2"
+                },
+                "StationID": "10005",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35125",
+                "StopID": "35125",
+                "StopName": {
+                    "Zh_tw": "中和國稅局",
+                    "En": "Zhonghe National Tax Administration"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 60,
+                "StopPosition": {
+                    "PositionLon": 121.4951329,
+                    "PositionLat": 24.99819818,
+                    "GeoHash": "wsqqhwy11"
+                },
+                "StationID": "3080",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35127",
+                "StopID": "35127",
+                "StopName": {
+                    "Zh_tw": "連城中和路口",
+                    "En": "Liancheng Zhonghe Rd. Intersection"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 61,
+                "StopPosition": {
+                    "PositionLon": 121.498554,
+                    "PositionLat": 25.001978,
+                    "GeoHash": "wsqqhz2x1"
+                },
+                "StationID": "10001",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35128",
+                "StopID": "35128",
+                "StopName": {
+                    "Zh_tw": "廟美里",
+                    "En": "Miaomei Village"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 62,
+                "StopPosition": {
+                    "PositionLon": 121.5003993,
+                    "PositionLat": 25.00264981,
+                    "GeoHash": "wsqqhz9fu"
+                },
+                "StationID": "3158",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35129",
+                "StopID": "35129",
+                "StopName": {
+                    "Zh_tw": "南山高中(中山路)",
+                    "En": "Nanshan High School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 63,
+                "StopPosition": {
+                    "PositionLon": 121.5026,
+                    "PositionLat": 25.00337,
+                    "GeoHash": "wsqqhzerp"
+                },
+                "StationID": "3109",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35130",
+                "StopID": "35130",
+                "StopName": {
+                    "Zh_tw": "佳和公園",
+                    "En": "Jiahe Park"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 64,
+                "StopPosition": {
+                    "PositionLon": 121.504545,
+                    "PositionLat": 25.004905,
+                    "GeoHash": "wsqqkbhbj"
+                },
+                "StationID": "3103",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35131",
+                "StopID": "35131",
+                "StopName": {
+                    "Zh_tw": "保生路口",
+                    "En": "Baosheng Rd. Entrance"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 65,
+                "StopPosition": {
+                    "PositionLon": 121.506749,
+                    "PositionLat": 25.006803,
+                    "GeoHash": "wsqqkbqe0"
+                },
+                "StationID": "3113",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35132",
+                "StopID": "35132",
+                "StopName": {
+                    "Zh_tw": "永平高中",
+                    "En": "Yongping High School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 66,
+                "StopPosition": {
+                    "PositionLon": 121.50974,
+                    "PositionLat": 25.00919,
+                    "GeoHash": "wsqqm0b9n"
+                },
+                "StationID": "3087",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35133",
+                "StopID": "35133",
+                "StopName": {
+                    "Zh_tw": "中山路口",
+                    "En": "Zhongshan Rd. Entrance"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 67,
+                "StopPosition": {
+                    "PositionLon": 121.51308,
+                    "PositionLat": 25.01056,
+                    "GeoHash": "wsqqm1515"
+                },
+                "StationID": "3059",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35134",
+                "StopID": "35134",
+                "StopName": {
+                    "Zh_tw": "捷運頂溪站",
+                    "En": "MRT Dingxi Sta."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 68,
+                "StopPosition": {
+                    "PositionLon": 121.515273,
+                    "PositionLat": 25.01258,
+                    "GeoHash": "wsqqm1ksz"
+                },
+                "StationID": "9621",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35135",
+                "StopID": "35135",
+                "StopName": {
+                    "Zh_tw": "中正橋頭",
+                    "En": "Zhongzheng Bridge Stop"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 69,
+                "StopPosition": {
+                    "PositionLon": 121.5162239,
+                    "PositionLat": 25.01604284,
+                    "GeoHash": "wsqqm4j3j"
+                },
+                "StationID": "50809",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35136",
+                "StopID": "35136",
+                "StopName": {
+                    "Zh_tw": "重慶南路三段(中正橋)",
+                    "En": "Chongqing S. Road Sec. 3 (Zhongzheng Bridge)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 70,
+                "StopPosition": {
+                    "PositionLon": 121.516898839078,
+                    "PositionLat": 25.0242546637841,
+                    "GeoHash": "wsqqm5tbu"
+                },
+                "StationID": "1000325",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT35137",
+                "StopID": "35137",
+                "StopName": {
+                    "Zh_tw": "寧波重慶路口",
+                    "En": "Ningbo & Chongqing Intersection"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 71,
+                "StopPosition": {
+                    "PositionLon": 121.5155658,
+                    "PositionLat": 25.02907366,
+                    "GeoHash": "wsqqmhkuv"
+                },
+                "StationID": "1000399",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT35138",
+                "StopID": "35138",
+                "StopName": {
+                    "Zh_tw": "中正二分局",
+                    "En": "Zhongzheng 2nd Police Dist."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 72,
+                "StopPosition": {
+                    "PositionLon": 121.514086870192,
+                    "PositionLat": 25.0326456333347,
+                    "GeoHash": "wsqqmj5ce"
+                },
+                "StationID": "1000513",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT35139",
+                "StopID": "35139",
+                "StopName": {
+                    "Zh_tw": "臺北法院",
+                    "En": "Taipei District Court"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 73,
+                "StopPosition": {
+                    "PositionLon": 121.51145502265425,
+                    "PositionLat": 25.035878170399293,
+                    "GeoHash": "wsqqmj9uw"
+                },
+                "StationID": "1896",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT35140",
+                "StopID": "35140",
+                "StopName": {
+                    "Zh_tw": "小南門(和平院區)",
+                    "En": "Xiaonan Gate (Heping Hospital)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 74,
+                "StopPosition": {
+                    "PositionLon": 121.508728,
+                    "PositionLat": 25.036841,
+                    "GeoHash": "wsqqkvzfn"
+                },
+                "StationID": "1165604809",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT35141",
+                "StopID": "35141",
+                "StopName": {
+                    "Zh_tw": "捷運西門站",
+                    "En": "MRT Ximen Sta."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 75,
+                "StopPosition": {
+                    "PositionLon": 121.5082192,
+                    "PositionLat": 25.04094605,
+                    "GeoHash": "wsqqkyxd4"
+                },
+                "StationID": "50040",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT35142",
+                "StopID": "35142",
+                "StopName": {
+                    "Zh_tw": "中華路北站",
+                    "En": "Zhonghua Rd. North Station"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 76,
+                "StopPosition": {
+                    "PositionLon": 121.5093021,
+                    "PositionLat": 25.04495097,
+                    "GeoHash": "wsqqmp237"
+                },
+                "StationID": "1000067",
+                "LocationCityCode": "TPE"
+            }
+        ],
+        "UpdateTime": "2026-12-24T12:52:20+08:00",
+        "VersionID": 9084
+    },
+    {
+        "RouteUID": "NWT10196",
+        "RouteID": "10196",
+        "RouteName": {
+            "Zh_tw": "706",
+            "En": "706"
+        },
+        "Operators": [
+            {
+                "OperatorID": "16176",
+                "OperatorName": {
+                    "Zh_tw": "臺北客運",
+                    "En": "Taipei Bus Co., Ltd."
+                },
+                "OperatorCode": "TaipeiBus",
+                "OperatorNo": "1407"
+            }
+        ],
+        "SubRouteUID": "NWT158514",
+        "SubRouteID": "158514",
+        "SubRouteName": {
+            "Zh_tw": "706",
+            "En": "706"
+        },
+        "Direction": 1,
+        "City": "NewTaipei",
+        "CityCode": "NWT",
+        "Stops": [
+            {
+                "StopUID": "NWT35144",
+                "StopID": "35144",
+                "StopName": {
+                    "Zh_tw": "重慶南路一段",
+                    "En": "Chongqing S. Road Sec. 1"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 1,
+                "StopPosition": {
+                    "PositionLon": 121.5131649,
+                    "PositionLat": 25.04469193,
+                    "GeoHash": "wsqqmp5pv"
+                },
+                "StationID": "1963",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT35145",
+                "StopID": "35145",
+                "StopName": {
+                    "Zh_tw": "博物館(襄陽)",
+                    "En": "Taiwan Museum (Xiangyang)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 2,
+                "StopPosition": {
+                    "PositionLon": 121.5146668,
+                    "PositionLat": 25.04337336,
+                    "GeoHash": "wsqqmph20"
+                },
+                "StationID": "2000",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT35146",
+                "StopID": "35146",
+                "StopName": {
+                    "Zh_tw": "捷運台大醫院站",
+                    "En": "MRT NTU Hospital Station"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 3,
+                "StopPosition": {
+                    "PositionLon": 121.516148167061,
+                    "PositionLat": 25.0419357569938,
+                    "GeoHash": "wsqqmntrg"
+                },
+                "StationID": "1994",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT35147",
+                "StopID": "35147",
+                "StopName": {
+                    "Zh_tw": "一女中(公園)",
+                    "En": "Taipei First Girls High School (Gongyuan)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 4,
+                "StopPosition": {
+                    "PositionLon": 121.5149627,
+                    "PositionLat": 25.03800782,
+                    "GeoHash": "wsqqmnh2z"
+                },
+                "StationID": "1847",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT35148",
+                "StopID": "35148",
+                "StopName": {
+                    "Zh_tw": "市立大學附小",
+                    "En": "Affiliated Experimental Elementary School of Taipei Municipal University of Education"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 5,
+                "StopPosition": {
+                    "PositionLon": 121.5149763,
+                    "PositionLat": 25.0364626,
+                    "GeoHash": "wsqqmjsxb"
+                },
+                "StationID": "1912",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT35149",
+                "StopID": "35149",
+                "StopName": {
+                    "Zh_tw": "南門",
+                    "En": "Nanmen"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 6,
+                "StopPosition": {
+                    "PositionLon": 121.51548,
+                    "PositionLat": 25.03348,
+                    "GeoHash": "wsqqmjhye"
+                },
+                "StationID": "1873",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT194523",
+                "StopID": "194523",
+                "StopName": {
+                    "Zh_tw": "自來水西分處(寧波)",
+                    "En": "Taipei Water Dept. West District Business Office (Ningbo)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 7,
+                "StopPosition": {
+                    "PositionLon": 121.5157,
+                    "PositionLat": 25.029828,
+                    "GeoHash": "wsqqmht13"
+                },
+                "StationID": "1916",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT35151",
+                "StopID": "35151",
+                "StopName": {
+                    "Zh_tw": "聯合醫院婦幼院區一",
+                    "En": "TCUH Branch of Women and Children 1"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 8,
+                "StopPosition": {
+                    "PositionLon": 121.518037534882,
+                    "PositionLat": 25.0299878580087,
+                    "GeoHash": "wsqqmhwdp"
+                },
+                "StationID": "50685",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT35152",
+                "StopID": "35152",
+                "StopName": {
+                    "Zh_tw": "南福板溪(南昌公園)",
+                    "En": "Nanfu Banxi (Nanchang Park)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 9,
+                "StopPosition": {
+                    "PositionLon": 121.52053,
+                    "PositionLat": 25.02681,
+                    "GeoHash": "wsqqm7bx9"
+                },
+                "StationID": "3905",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT35153",
+                "StopID": "35153",
+                "StopName": {
+                    "Zh_tw": "和平西路一段",
+                    "En": "Heping W. Rd. Sec. 1"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 10,
+                "StopPosition": {
+                    "PositionLon": 121.517263,
+                    "PositionLat": 25.026994,
+                    "GeoHash": "wsqqmhn0v"
+                },
+                "StationID": "1925",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT35154",
+                "StopID": "35154",
+                "StopName": {
+                    "Zh_tw": "重慶南路三段(中正橋)",
+                    "En": "Chongqing S. Road Sec. 3 (Zhongzheng Bridge)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 11,
+                "StopPosition": {
+                    "PositionLon": 121.516528,
+                    "PositionLat": 25.024804,
+                    "GeoHash": "wsqqm5tsh"
+                },
+                "StationID": "1920",
+                "LocationCityCode": "TPE"
+            },
+            {
+                "StopUID": "NWT35155",
+                "StopID": "35155",
+                "StopName": {
+                    "Zh_tw": "捷運頂溪站",
+                    "En": "MRT Dingxi Sta."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 12,
+                "StopPosition": {
+                    "PositionLon": 121.5155769771344,
+                    "PositionLat": 25.014430464101867,
+                    "GeoHash": "wsqqm1szw"
+                },
+                "StationID": "1165606035",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35156",
+                "StopID": "35156",
+                "StopName": {
+                    "Zh_tw": "中興街口",
+                    "En": "Zhongxing St. Entrance"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 13,
+                "StopPosition": {
+                    "PositionLon": 121.5147464,
+                    "PositionLat": 25.0115956,
+                    "GeoHash": "wsqqm1hr4"
+                },
+                "StationID": "3002",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35157",
+                "StopID": "35157",
+                "StopName": {
+                    "Zh_tw": "中山路口",
+                    "En": "Zhongshan Rd. Entrance"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 14,
+                "StopPosition": {
+                    "PositionLon": 121.5126727,
+                    "PositionLat": 25.01075535,
+                    "GeoHash": "wsqqm14f4"
+                },
+                "StationID": "10043",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35158",
+                "StopID": "35158",
+                "StopName": {
+                    "Zh_tw": "永平高中",
+                    "En": "Yongping High School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 15,
+                "StopPosition": {
+                    "PositionLon": 121.50956,
+                    "PositionLat": 25.009358,
+                    "GeoHash": "wsqqm0bd1"
+                },
+                "StationID": "3086",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35159",
+                "StopID": "35159",
+                "StopName": {
+                    "Zh_tw": "保生路口",
+                    "En": "Baosheng Rd. Entrance"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 16,
+                "StopPosition": {
+                    "PositionLon": 121.50639288518,
+                    "PositionLat": 25.006740270571,
+                    "GeoHash": "wsqqkbq6b"
+                },
+                "StationID": "10044",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35160",
+                "StopID": "35160",
+                "StopName": {
+                    "Zh_tw": "佳和公園",
+                    "En": "Jiahe Park"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 17,
+                "StopPosition": {
+                    "PositionLon": 121.504269,
+                    "PositionLat": 25.004997,
+                    "GeoHash": "wsqqkbh8w"
+                },
+                "StationID": "10045",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35161",
+                "StopID": "35161",
+                "StopName": {
+                    "Zh_tw": "南山高中(中山路)",
+                    "En": "Nanshan High School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 18,
+                "StopPosition": {
+                    "PositionLon": 121.5024348,
+                    "PositionLat": 25.00349205,
+                    "GeoHash": "wsqqhzerg"
+                },
+                "StationID": "10046",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35162",
+                "StopID": "35162",
+                "StopName": {
+                    "Zh_tw": "廟美里",
+                    "En": "Miaomei Village"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 19,
+                "StopPosition": {
+                    "PositionLon": 121.500513343799,
+                    "PositionLat": 25.0028038820612,
+                    "GeoHash": "wsqqhz9gz"
+                },
+                "StationID": "10047",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35163",
+                "StopID": "35163",
+                "StopName": {
+                    "Zh_tw": "連城中和路口",
+                    "En": "Liancheng Zhonghe Rd. Intersection"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 20,
+                "StopPosition": {
+                    "PositionLon": 121.498749,
+                    "PositionLat": 25.002187,
+                    "GeoHash": "wsqqhz88q"
+                },
+                "StationID": "10002",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35165",
+                "StopID": "35165",
+                "StopName": {
+                    "Zh_tw": "中和國稅局",
+                    "En": "Zhonghe National Tax Administration"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 21,
+                "StopPosition": {
+                    "PositionLon": 121.4948985,
+                    "PositionLat": 24.99825646,
+                    "GeoHash": "wsqqhwvck"
+                },
+                "StationID": "10004",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35166",
+                "StopID": "35166",
+                "StopName": {
+                    "Zh_tw": "台貿一村",
+                    "En": "Taimao Village 1"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 22,
+                "StopPosition": {
+                    "PositionLon": 121.492254369312,
+                    "PositionLat": 24.99673,
+                    "GeoHash": "wsqqhwebw"
+                },
+                "StationID": "3084",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35168",
+                "StopID": "35168",
+                "StopName": {
+                    "Zh_tw": "連城中正路口",
+                    "En": "Liancheng Zhongzheng Intersection"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 23,
+                "StopPosition": {
+                    "PositionLon": 121.484217,
+                    "PositionLat": 24.996296,
+                    "GeoHash": "wsqqhqqjg"
+                },
+                "StationID": "10007",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35169",
+                "StopID": "35169",
+                "StopName": {
+                    "Zh_tw": "連城路",
+                    "En": "Liancheng Rd."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 24,
+                "StopPosition": {
+                    "PositionLon": 121.483264,
+                    "PositionLat": 24.996019,
+                    "GeoHash": "wsqqhqmkm"
+                },
+                "StationID": "10008",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35170",
+                "StopID": "35170",
+                "StopName": {
+                    "Zh_tw": "中和高中",
+                    "En": "Zhonghe Senior High School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 25,
+                "StopPosition": {
+                    "PositionLon": 121.478575833983,
+                    "PositionLat": 24.9941775057553,
+                    "GeoHash": "wsqqhq1cx"
+                },
+                "StationID": "3072",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35171",
+                "StopID": "35171",
+                "StopName": {
+                    "Zh_tw": "駕訓中心",
+                    "En": "Drivers Training Center"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 26,
+                "StopPosition": {
+                    "PositionLon": 121.47477,
+                    "PositionLat": 24.99121,
+                    "GeoHash": "wsqqhjx0r"
+                },
+                "StationID": "10055",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35172",
+                "StopID": "35172",
+                "StopName": {
+                    "Zh_tw": "變電所",
+                    "En": "Transformer Station"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 27,
+                "StopPosition": {
+                    "PositionLon": 121.470588,
+                    "PositionLat": 24.989443,
+                    "GeoHash": "wsqqhjhnj"
+                },
+                "StationID": "10056",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35173",
+                "StopID": "35173",
+                "StopName": {
+                    "Zh_tw": "平和里",
+                    "En": "Pinghe Village"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 28,
+                "StopPosition": {
+                    "PositionLon": 121.468808,
+                    "PositionLat": 24.988513,
+                    "GeoHash": "wsqqhj4bs"
+                },
+                "StationID": "10057",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35174",
+                "StopID": "35174",
+                "StopName": {
+                    "Zh_tw": "永豐路口",
+                    "En": "Yongfeng Rd. Entrance"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 29,
+                "StopPosition": {
+                    "PositionLon": 121.4659091,
+                    "PositionLat": 24.98695477,
+                    "GeoHash": "wsqqhh8z8"
+                },
+                "StationID": "10058",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35175",
+                "StopID": "35175",
+                "StopName": {
+                    "Zh_tw": "清水國小",
+                    "En": "Qingshui Elementary School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 30,
+                "StopPosition": {
+                    "PositionLon": 121.462148,
+                    "PositionLat": 24.985487,
+                    "GeoHash": "wsqq5uqp1"
+                },
+                "StationID": "10059",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35176",
+                "StopID": "35176",
+                "StopName": {
+                    "Zh_tw": "臺灣新北地方法院(金城)",
+                    "En": "New Taipei District Court(Jincheng)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 31,
+                "StopPosition": {
+                    "PositionLon": 121.459145,
+                    "PositionLat": 24.984575,
+                    "GeoHash": "wsqq5u7ce"
+                },
+                "StationID": "3207",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35177",
+                "StopID": "35177",
+                "StopName": {
+                    "Zh_tw": "中正國中",
+                    "En": "Zhongzheng Junior High School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 32,
+                "StopPosition": {
+                    "PositionLon": 121.45657,
+                    "PositionLat": 24.98313,
+                    "GeoHash": "wsqq5u1cr"
+                },
+                "StationID": "10060",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35178",
+                "StopID": "35178",
+                "StopName": {
+                    "Zh_tw": "裕民路口(金城路)",
+                    "En": "Yumin Rd. Entrance"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 33,
+                "StopPosition": {
+                    "PositionLon": 121.45461,
+                    "PositionLat": 24.98184,
+                    "GeoHash": "wsqq5gb9c"
+                },
+                "StationID": "10061",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35179",
+                "StopID": "35179",
+                "StopName": {
+                    "Zh_tw": "新北高工(金城)",
+                    "En": "New Taipei Vocational High School(Jincheng)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 34,
+                "StopPosition": {
+                    "PositionLon": 121.45213,
+                    "PositionLat": 24.97976,
+                    "GeoHash": "wsqq5eqtx"
+                },
+                "StationID": "10062",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35180",
+                "StopID": "35180",
+                "StopName": {
+                    "Zh_tw": "柑林橋",
+                    "En": "Ganlin Bridge"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 35,
+                "StopPosition": {
+                    "PositionLon": 121.450533,
+                    "PositionLat": 24.978481,
+                    "GeoHash": "wsqq5ejw4"
+                },
+                "StationID": "3215",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35181",
+                "StopID": "35181",
+                "StopName": {
+                    "Zh_tw": "土城醫院",
+                    "En": "Tucheng Hospital"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 36,
+                "StopPosition": {
+                    "PositionLon": 121.44737,
+                    "PositionLat": 24.97613,
+                    "GeoHash": "wsqq5dg28"
+                },
+                "StationID": "3213",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35182",
+                "StopID": "35182",
+                "StopName": {
+                    "Zh_tw": "捷運土城站",
+                    "En": "MRT Tucheng Station"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 37,
+                "StopPosition": {
+                    "PositionLon": 121.444004,
+                    "PositionLat": 24.972964,
+                    "GeoHash": "wsqq5d0y4"
+                },
+                "StationID": "1001209",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35183",
+                "StopID": "35183",
+                "StopName": {
+                    "Zh_tw": "土城區公所",
+                    "En": "TuCheng Dist. Office"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 38,
+                "StopPosition": {
+                    "PositionLon": 121.44303,
+                    "PositionLat": 24.97172,
+                    "GeoHash": "wsqq59bng"
+                },
+                "StationID": "3178",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35184",
+                "StopID": "35184",
+                "StopName": {
+                    "Zh_tw": "忠義路口",
+                    "En": "Zhongyi Rd. Entrance"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 39,
+                "StopPosition": {
+                    "PositionLon": 121.44003,
+                    "PositionLat": 24.9693,
+                    "GeoHash": "wsqq53tbt"
+                },
+                "StationID": "3201",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35185",
+                "StopID": "35185",
+                "StopName": {
+                    "Zh_tw": "捷運永寧站",
+                    "En": "MRT Yongning Station"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 40,
+                "StopPosition": {
+                    "PositionLon": 121.436241,
+                    "PositionLat": 24.967055,
+                    "GeoHash": "wsqq5355t"
+                },
+                "StationID": "1165605486",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35186",
+                "StopID": "35186",
+                "StopName": {
+                    "Zh_tw": "中央路三段",
+                    "En": "Zhongyang Rd. Sec. 3"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 41,
+                "StopPosition": {
+                    "PositionLon": 121.4334,
+                    "PositionLat": 24.96564,
+                    "GeoHash": "wsqq52c57"
+                },
+                "StationID": "3186",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35187",
+                "StopID": "35187",
+                "StopName": {
+                    "Zh_tw": "土城國中",
+                    "En": "Tucheng Junior High School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 42,
+                "StopPosition": {
+                    "PositionLon": 121.42989,
+                    "PositionLat": 24.96478,
+                    "GeoHash": "wsqq50ww3"
+                },
+                "StationID": "3182",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35188",
+                "StopID": "35188",
+                "StopName": {
+                    "Zh_tw": "福德宮",
+                    "En": "Fude Temple"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 43,
+                "StopPosition": {
+                    "PositionLon": 121.427601,
+                    "PositionLat": 24.964222,
+                    "GeoHash": "wsqq50sgh"
+                },
+                "StationID": "10064",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35189",
+                "StopID": "35189",
+                "StopName": {
+                    "Zh_tw": "土城工業區",
+                    "En": "Tucheng Industrial Dist."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 44,
+                "StopPosition": {
+                    "PositionLon": 121.424821,
+                    "PositionLat": 24.962652,
+                    "GeoHash": "wsqq506cg"
+                },
+                "StationID": "3176",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35190",
+                "StopID": "35190",
+                "StopName": {
+                    "Zh_tw": "大暖路口",
+                    "En": "Danuan Rd. Entrance"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 45,
+                "StopPosition": {
+                    "PositionLon": 121.4223813,
+                    "PositionLat": 24.96195809,
+                    "GeoHash": "wsqq501jf"
+                },
+                "StationID": "10065",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT184278",
+                "StopID": "184278",
+                "StopName": {
+                    "Zh_tw": "捷運頂埔站",
+                    "En": "MRT Dingpu Sta."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 46,
+                "StopPosition": {
+                    "PositionLon": 121.419797,
+                    "PositionLat": 24.960185,
+                    "GeoHash": "wsqmfzz5w"
+                },
+                "StationID": "72673",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35192",
+                "StopID": "35192",
+                "StopName": {
+                    "Zh_tw": "頂埔",
+                    "En": "Dingpu"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 47,
+                "StopPosition": {
+                    "PositionLon": 121.416875,
+                    "PositionLat": 24.958125,
+                    "GeoHash": "wsqmfzmpd"
+                },
+                "StationID": "3236",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35193",
+                "StopID": "35193",
+                "StopName": {
+                    "Zh_tw": "頂埔國小",
+                    "En": "Dingpu Elementary School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 48,
+                "StopPosition": {
+                    "PositionLon": 121.413997,
+                    "PositionLat": 24.956231,
+                    "GeoHash": "wsqmfz4ux"
+                },
+                "StationID": "3238",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35194",
+                "StopID": "35194",
+                "StopName": {
+                    "Zh_tw": "捷運媽祖田站(太陽城社區)",
+                    "En": "MRT Mazutian Sta.(Taiyangcheng Community)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 49,
+                "StopPosition": {
+                    "PositionLon": 121.41202,
+                    "PositionLat": 24.95344,
+                    "GeoHash": "wsqmfy9s3"
+                },
+                "StationID": "3245",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35195",
+                "StopID": "35195",
+                "StopName": {
+                    "Zh_tw": "媽祖田",
+                    "En": "Mazutian"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 50,
+                "StopPosition": {
+                    "PositionLon": 121.410662,
+                    "PositionLat": 24.951531,
+                    "GeoHash": "wsqmfy291"
+                },
+                "StationID": "3239",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35196",
+                "StopID": "35196",
+                "StopName": {
+                    "Zh_tw": "德門廟",
+                    "En": "Demen Temple"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 51,
+                "StopPosition": {
+                    "PositionLon": 121.4065648,
+                    "PositionLat": 24.948131,
+                    "GeoHash": "wsqmfttt6"
+                },
+                "StationID": "73115",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35197",
+                "StopID": "35197",
+                "StopName": {
+                    "Zh_tw": "長壽山",
+                    "En": "Changshoushan"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 52,
+                "StopPosition": {
+                    "PositionLon": 121.404,
+                    "PositionLat": 24.94539,
+                    "GeoHash": "wsqmft5tq"
+                },
+                "StationID": "3292",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35198",
+                "StopID": "35198",
+                "StopName": {
+                    "Zh_tw": "捷運長壽山站",
+                    "En": "MRT Changshoushan Sta."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 53,
+                "StopPosition": {
+                    "PositionLon": 121.40262,
+                    "PositionLat": 24.94426,
+                    "GeoHash": "wsqmfsfwy"
+                },
+                "StationID": "3309",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35199",
+                "StopID": "35199",
+                "StopName": {
+                    "Zh_tw": "溪北里",
+                    "En": "Xibei Village"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 54,
+                "StopPosition": {
+                    "PositionLon": 121.401205,
+                    "PositionLat": 24.943423,
+                    "GeoHash": "wsqmfsc9v"
+                },
+                "StationID": "3301",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35200",
+                "StopID": "35200",
+                "StopName": {
+                    "Zh_tw": "加油站",
+                    "En": "Gas Sta."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 55,
+                "StopPosition": {
+                    "PositionLon": 121.397735,
+                    "PositionLat": 24.941729,
+                    "GeoHash": "wsqmfkx0h"
+                },
+                "StationID": "3284",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35201",
+                "StopID": "35201",
+                "StopName": {
+                    "Zh_tw": "介壽路三段",
+                    "En": "Jieshou Rd. Sec. 3"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 56,
+                "StopPosition": {
+                    "PositionLon": 121.3955,
+                    "PositionLat": 24.93879,
+                    "GeoHash": "wsqmf7vwb"
+                },
+                "StationID": "3279",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35202",
+                "StopID": "35202",
+                "StopName": {
+                    "Zh_tw": "橫溪",
+                    "En": "Hengxi"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 57,
+                "StopPosition": {
+                    "PositionLon": 121.395702,
+                    "PositionLat": 24.937009,
+                    "GeoHash": "wsqmf7tss"
+                },
+                "StationID": "3308",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35203",
+                "StopID": "35203",
+                "StopName": {
+                    "Zh_tw": "林厝",
+                    "En": "Lincuo"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 58,
+                "StopPosition": {
+                    "PositionLon": 121.39332,
+                    "PositionLat": 24.93579,
+                    "GeoHash": "wsqmf77vt"
+                },
+                "StationID": "3291",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35204",
+                "StopID": "35204",
+                "StopName": {
+                    "Zh_tw": "溪南里",
+                    "En": "Xinan Village"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 59,
+                "StopPosition": {
+                    "PositionLon": 121.39094,
+                    "PositionLat": 24.935396,
+                    "GeoHash": "wsqmf765j"
+                },
+                "StationID": "3302",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35205",
+                "StopID": "35205",
+                "StopName": {
+                    "Zh_tw": "員潭仔溝",
+                    "En": "Yuantanzigou"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 60,
+                "StopPosition": {
+                    "PositionLon": 121.386343,
+                    "PositionLat": 24.933125,
+                    "GeoHash": "wsqmf4yvf"
+                },
+                "StationID": "3294",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35206",
+                "StopID": "35206",
+                "StopName": {
+                    "Zh_tw": "介壽路一段412巷",
+                    "En": "Jusheng Company"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 61,
+                "StopPosition": {
+                    "PositionLon": 121.38342,
+                    "PositionLat": 24.93097,
+                    "GeoHash": "wsqmf4s9q"
+                },
+                "StationID": "3303",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35207",
+                "StopID": "35207",
+                "StopName": {
+                    "Zh_tw": "怡華",
+                    "En": "Yihua"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 62,
+                "StopPosition": {
+                    "PositionLon": 121.381844,
+                    "PositionLat": 24.93057,
+                    "GeoHash": "wsqmf47x1"
+                },
+                "StationID": "18038",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35208",
+                "StopID": "35208",
+                "StopName": {
+                    "Zh_tw": "介壽國小",
+                    "En": "Jieshou Elementary School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 63,
+                "StopPosition": {
+                    "PositionLon": 121.378884,
+                    "PositionLat": 24.930482,
+                    "GeoHash": "wsqmf43qs"
+                },
+                "StationID": "73051",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35209",
+                "StopID": "35209",
+                "StopName": {
+                    "Zh_tw": "礁溪里",
+                    "En": "JiaoXi Village"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 64,
+                "StopPosition": {
+                    "PositionLon": 121.375808,
+                    "PositionLat": 24.932687,
+                    "GeoHash": "wsqmcfz5m"
+                },
+                "StationID": "18049",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35210",
+                "StopID": "35210",
+                "StopName": {
+                    "Zh_tw": "三峽老街(復興路)",
+                    "En": "Sanxia Old Street (Fuxing Rd.)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 65,
+                "StopPosition": {
+                    "PositionLon": 121.374048,
+                    "PositionLat": 24.936578,
+                    "GeoHash": "wsqmcgtfh"
+                },
+                "StationID": "72705",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35211",
+                "StopID": "35211",
+                "StopName": {
+                    "Zh_tw": "復興路",
+                    "En": "Fuxing Rd."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 66,
+                "StopPosition": {
+                    "PositionLon": 121.37294,
+                    "PositionLat": 24.937495,
+                    "GeoHash": "wsqmcgtp6"
+                },
+                "StationID": "18053",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35212",
+                "StopID": "35212",
+                "StopName": {
+                    "Zh_tw": "三峽國中",
+                    "En": "Sanxia Junior High School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 67,
+                "StopPosition": {
+                    "PositionLon": 121.370933,
+                    "PositionLat": 24.938441,
+                    "GeoHash": "wsqmcggsg"
+                },
+                "StationID": "18055",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT196418",
+                "StopID": "196418",
+                "StopName": {
+                    "Zh_tw": "三峽國中一",
+                    "En": "Sanxia Junior High School I"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 68,
+                "StopPosition": {
+                    "PositionLon": 121.369821,
+                    "PositionLat": 24.938765,
+                    "GeoHash": "wsqmcgfyc"
+                },
+                "StationID": "1165603732",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT224647",
+                "StopID": "224647",
+                "StopName": {
+                    "Zh_tw": "捷運三峽站",
+                    "En": "MRT Sanxia Sta."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 69,
+                "StopPosition": {
+                    "PositionLon": 121.376418,
+                    "PositionLat": 24.938982,
+                    "GeoHash": "wsqmcup85"
+                },
+                "StationID": "1165610585",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT224648",
+                "StopID": "224648",
+                "StopName": {
+                    "Zh_tw": "龍埔國小",
+                    "En": "Long Pu Elementary School"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 70,
+                "StopPosition": {
+                    "PositionLon": 121.37713,
+                    "PositionLat": 24.940468,
+                    "GeoHash": "wsqmfh20u"
+                },
+                "StationID": "72729",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT57546",
+                "StopID": "57546",
+                "StopName": {
+                    "Zh_tw": "大學學成路口",
+                    "En": "Daxue and Xuecheng Rd. Intersection"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 71,
+                "StopPosition": {
+                    "PositionLon": 121.3753109,
+                    "PositionLat": 24.94310583,
+                    "GeoHash": "wsqmcuyb1"
+                },
+                "StationID": "18021",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35216",
+                "StopID": "35216",
+                "StopName": {
+                    "Zh_tw": "臺北大學正門",
+                    "En": "Nat'l Taipei U. (Main Gate)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 72,
+                "StopPosition": {
+                    "PositionLon": 121.373877,
+                    "PositionLat": 24.944914,
+                    "GeoHash": "wsqmcvjf8"
+                },
+                "StationID": "18007",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35217",
+                "StopID": "35217",
+                "StopName": {
+                    "Zh_tw": "學勤路",
+                    "En": "Xuechin Rd."
+                },
+                "StopBoarding": 0,
+                "StopSequence": 73,
+                "StopPosition": {
+                    "PositionLon": 121.37486,
+                    "PositionLat": 24.94605,
+                    "GeoHash": "wsqmcvq3r"
+                },
+                "StationID": "18006",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT35218",
+                "StopID": "35218",
+                "StopName": {
+                    "Zh_tw": "大學風呂(大義路)",
+                    "En": "Daxue Fenglu Community(Dayi Rd.)"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 74,
+                "StopPosition": {
+                    "PositionLon": 121.37729,
+                    "PositionLat": 24.94671,
+                    "GeoHash": "wsqmfj2jp"
+                },
+                "StationID": "3272",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT224649",
+                "StopID": "224649",
+                "StopName": {
+                    "Zh_tw": "大義路口",
+                    "En": "Dayi Rd. Entrance"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 75,
+                "StopPosition": {
+                    "PositionLon": 121.378664,
+                    "PositionLat": 24.944032,
+                    "GeoHash": "wsqmfhcjx"
+                },
+                "StationID": "72727",
+                "LocationCityCode": "NWT"
+            },
+            {
+                "StopUID": "NWT191742",
+                "StopID": "191742",
+                "StopName": {
+                    "Zh_tw": "三峽二站",
+                    "En": "Sanxia Stop 2"
+                },
+                "StopBoarding": 0,
+                "StopSequence": 76,
+                "StopPosition": {
+                    "PositionLon": 121.378934,
+                    "PositionLat": 24.941182,
+                    "GeoHash": "wsqmfh3ky"
+                },
+                "StationID": "72702",
+                "LocationCityCode": "NWT"
+            }
+        ],
+        "UpdateTime": "2026-12-24T12:52:20+08:00",
+        "VersionID": 9084
+    }
+]

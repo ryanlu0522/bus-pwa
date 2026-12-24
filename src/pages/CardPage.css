@@ -1,0 +1,125 @@
+
+/* 路線容器 */
+.direction-container {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+/* 方向區塊 */
+.direction-panel {
+  width: 100%;
+}
+
+/* Direction Tabs */
+.direction-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.direction-tabs button {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  background: white;
+  color: #333333;
+  cursor: pointer;
+}
+
+.direction-tabs button.active {
+  background: #1976d2;
+  color: white;
+  border-color: #1976d2;
+}
+
+/* 起點與終點 */
+.route-direction {
+  font-size: 13px;
+  color: #666666;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+/* 站牌清單 */
+.stop-list {
+  height: 500px;
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 單一站牌 */
+.stop-card {
+  width: 200px;
+  padding: 8px;
+  margin-bottom: 10px;
+
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* 站序圓形標記 */
+.stop-sequence {
+  width: 24px;
+  height: 24px;
+
+  border-radius: 50%;
+  background-color: #1976d2;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 12px;
+  font-weight: bold;
+  flex-shrink: 0;
+
+  position: relative;
+  z-index: 2;
+}
+
+/* 站牌名稱 */
+.stop-name {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* 站牌連接線 */
+.stop-card:not(:last-child)::after {
+  content: "";
+
+  position: absolute;
+  left: 18.5px;
+  top: 50%;
+
+  width: 3px;
+  height: calc(100% + 10px);
+
+  background-color: #1976d2;
+  z-index: 1;
+}
+
+/* 手機版 */
+@media (max-width: 600px) {
+  .direction-container {
+    flex-direction: column;
+  }
+
+  .stop-list {
+    height: 300px;
+  }
+}

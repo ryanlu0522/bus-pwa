@@ -11,8 +11,8 @@ function HomePage() {
         <button>
           查詢附近站牌
         </button>
-        <p>revision: 6</p>
-        <p>pass busID from HomePage to CardPage</p>
+        <p>revision: 7</p>
+        <p>add 706 stop names</p>
       </div>
 
       <div className="card-container">

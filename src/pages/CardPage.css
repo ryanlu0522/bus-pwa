@@ -14,6 +14,7 @@
 /* Direction Tabs */
 .direction-tabs {
   display: flex;
+  padding: 0 8px;
   gap: 10px;
   margin-bottom: 20px;
 }
@@ -113,6 +114,11 @@
   z-index: 1;
 }
 
+
+.back-button {
+  margin-top: 36px;
+}
+
 /* 手機版 */
 @media (max-width: 600px) {
   .direction-container {
@@ -120,6 +126,6 @@
   }
 
   .stop-list {
-    height: 500px;
+    height: 480px;
   }
 }

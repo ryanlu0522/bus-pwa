@@ -11,8 +11,8 @@ function HomePage() {
         <button>
           查詢附近站牌
         </button>
-        <p>revision: 7</p>
-        <p>add 706 stop names</p>
+        <p>revision: 8</p>
+        <p>modify some layout</p>
       </div>
 
       <div className="card-container">

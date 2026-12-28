@@ -27,14 +27,14 @@ function CardPage() {
           onClick={() => setSelectedDirection(0)}
           className={selectedDirection === 0 ? "active" : ""}
         >
-          Direction 0
+          去程
         </button>
 
         <button
           onClick={() => setSelectedDirection(1)}
           className={selectedDirection === 1 ? "active" : ""}
         >
-          Direction 1
+          返程
         </button>
       </div>
 
@@ -43,7 +43,7 @@ function CardPage() {
         <div className="direction-container">
           <div className="direction-panel">
 
-            <h2>Direction {selectedRoute.Direction}</h2>
+            
 
             {/* 起點 → 終點 */}
             <p className="route-direction">
@@ -79,7 +79,7 @@ function CardPage() {
       )}
 
       {/* 返回首頁 */}
-      <button onClick={() => navigate('/')}>
+      <button className="back-button" onClick={() => navigate('/')}>
         返回首頁
       </button>
     </main>

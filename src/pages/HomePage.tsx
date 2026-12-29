@@ -11,8 +11,8 @@ function HomePage() {
         <button>
           查詢附近站牌
         </button>
-        <p>revision: 8</p>
-        <p>modify some layout</p>
+        <p>revision: 9</p>
+        <p>enable backend get token and dynamic load bus stops</p>
       </div>
 
       <div className="card-container">

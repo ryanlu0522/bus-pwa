@@ -76,12 +76,26 @@ async function getBusRoute(
   const url =
     `https://tdx.transportdata.tw/api/basic/v2/Bus/StopOfRoute/City/${city}/${encodeURIComponent(busID)}?$format=JSON`;
 
-  const response = await fetch(url, {
+  let response = await fetch(url, {
     method: "GET",
     headers: {
       Authorization: `Bearer ${token}`
     }
   });
+
+  // do it again
+  if(response.status===401) {
+    const tokenData = await getTdxToken();
+    token = tokenData.access_token;
+    localStorage.setItem("tdx_token", token);
+
+    response = await fetch(url, {
+      method: "GET",
+      headers: {
+        Authorization: `Bearer ${token}`
+      }
+    });
+  }
 
   if (!response.ok) {
     throw new Error(`Bus API Error: ${response.status}`);
@@ -121,10 +135,13 @@ function CardPage() {
         setError("");
         setRoutes([]);
         
-        const tokenData = await getTdxToken();
-        const token = tokenData.access_token;
+        let token = localStorage.getItem("tdx_token");
 
-        localStorage.setItem("tdx_token", token);
+        if(!token) {
+          const tokenData = await getTdxToken();
+          token = tokenData.access_token;
+          localStorage.setItem("tdx_token", token);
+        }
 
         for (const city of cities) {
           const result = await getBusRoute(

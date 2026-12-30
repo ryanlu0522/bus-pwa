@@ -11,8 +11,8 @@ function HomePage() {
         <button>
           查詢附近站牌
         </button>
-        <p>revision: 10</p>
-        <p>update</p>
+        <p>revision: 11</p>
+        <p>store tdx_token in localstorage</p>
       </div>
 
       <div className="card-container">

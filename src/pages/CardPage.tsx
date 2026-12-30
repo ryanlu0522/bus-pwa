@@ -52,9 +52,7 @@ interface BusRoute {
 
 async function getTdxToken(): Promise<TdxTokenResponse> {
 
-  const response = await fetch(
-    "https://businfo-tdx-token-get.cloud.run/"
-  );
+  const response = await fetch("https://businfo-tdx-token-get.cloud.run/");
 
   if (!response.ok) {
     throw new Error(`Token API Error: ${response.status}`);
